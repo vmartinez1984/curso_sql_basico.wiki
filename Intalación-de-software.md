@@ -35,9 +35,13 @@ Llene el formulario conmo en la siguiente imagen
 <img width="1614" height="1225" alt="image" src="https://github.com/user-attachments/assets/e55cf681-9bf2-4e19-9407-2c305bdbe50e" />
 
 Container name: mariadb
+
 Host port: 3306 (Si ya tiene instado Mysql o MariaDb, elija otro puerto por ej el 3307 o proceda a bajar el servicio temporalmente)
+
 MARIADB_ROOT_PASSWORD: 123456 (Por recomendacion la contraseña en ambiente de desarrollo debe ser facil de recordar)
+
 De click en Run 
+
 Es posible que aparezca un cuadro de dialogo, solictando permiso de acceso a red, de click en permitir.
 Vaya a menu lateral y seleccione **Containers**, su base de datos ya debe de estar en linea.
 <img width="1608" height="465" alt="image" src="https://github.com/user-attachments/assets/57b606e2-c4ff-4bab-bfe6-6836de54601c" />
