@@ -14,6 +14,8 @@ Ejemplos de SGBD: Oracle, MySql, Sqlite, MS Sql server, Postgress
 
 ## Herramientas de gestion de bases de datos
 Ahora para ver los datos y hacer consultas por medio de una interfaz gráfica, utilizamos algunas herramientas como HeidiSql, Dbaver, Sql server Studio.
+
+
 <img width="171" height="180" alt="image" src="https://github.com/user-attachments/assets/b931bf22-6b50-4a4c-aa7e-46483fb5f09d" />
 <img width="341" height="174" alt="image" src="https://github.com/user-attachments/assets/ca466d22-102b-4976-b8a3-769551bcf218" />
 <img width="303" height="180" alt="image" src="https://github.com/user-attachments/assets/386daa1a-bf33-4192-be20-ff00c3bc1750" />
@@ -22,7 +24,7 @@ Ahora para ver los datos y hacer consultas por medio de una interfaz gráfica, u
 
 Algunas de estas herramientas nos permiten conectarnos a varios gestores de base de datos o motores de base de datos.
 
-Para nuestras prácticas usaremos HeidiSqk
+Para nuestras prácticas usaremos HeidiSql
 
 
 
