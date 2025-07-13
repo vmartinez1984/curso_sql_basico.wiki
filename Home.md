@@ -5,7 +5,7 @@
 ## Temario
 
 <ol>
-  <li>[INTRODUCCIÓN](https://github.com/vmartinez1984/curso_sql_basico/wiki/1-Introducci%C3%B3n)
+  <li> <a href="https://github.com/vmartinez1984/curso_sql_basico/wiki/1-Introducci%C3%B3n">Introducción</a>
     <ol>
       <li>Antecedentes</li>
       <li>El lenguaje SQL</li>
