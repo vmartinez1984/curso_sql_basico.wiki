@@ -32,6 +32,7 @@ Para inicializar el git
 ```
 git init
 ```
+
 Agregar todos los archivos al repositorio
 ```
 git add .
@@ -45,6 +46,7 @@ git commit -m "Mi primer commit o el comentario que quiera"
 Agregamosun repositorio remoto
 ```
 git remote add origin https://github.com/vmartinez1984/repo_basico.git
+```
 
 Subimos los archivos al repositorio Github
 ```
