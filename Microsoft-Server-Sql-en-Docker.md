@@ -51,7 +51,7 @@ Ejecutara el Visual Installer
 <br/>
 De click a instalar y espere
 
-<img width="1297" height="739" alt="image" src="https://github.com/user-attachments/assets/f348cca2-6445-42e6-8dbb-4e5c85293378" />
+<img width="1297" alt="image" src="https://github.com/user-attachments/assets/f348cca2-6445-42e6-8dbb-4e5c85293378" />
 
 De click en conectar
 
