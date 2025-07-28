@@ -1,0 +1,36 @@
+# Sql server en Docker
+Cuando se usa el ecosistema dotnet, se usa la dupla C# y MS Sql, las herramientas son fáciles de usar. Por ello es necesario darle un vistazo, para esto lo instalaremos en Docker.
+
+# Instalación
+Abra cmd y ejecute
+```
+docker pull mcr.microsoft.com/mssql/server:2022-latest
+```
+Esto descargara la imagen oficial de Microsoft, una vez que se descargo vera en su docker en la sección de imagenes algo como esto:
+
+<img width="426" height="63" alt="image" src="https://github.com/user-attachments/assets/d007f072-1559-4dbc-b6a2-facb661dc8cc" />
+
+De click en el botón de Run, abrira un cuadro de dialogo
+
+<img width="807" height="580" alt="image" src="https://github.com/user-attachments/assets/5394f570-75cd-45af-83ba-410e92cfc4fd" />
+
+De click en la flecha abajo para que muestre la opciones de arranque de contenedor
+
+<img width="701" height="669" alt="image" src="https://github.com/user-attachments/assets/45060d2b-aa12-422d-9c12-688a123a285d" />
+
+Llenelo con los siguientes datos:
+
+- Container name: ms_sql (Puede colocar algun otro solo hagalo en snake_case)
+- Host port: 1433 (Puedo cambiarlo solo recuerde el puerto a usar)
+Variables de entorno
+- ACCEPT_EULA=Y 
+- MSSQL_SA_PASSWORD=SqlBasico2025# (Puede colocar la que quiera solo debe cumplir las condiciones de contraseña segura, vea la referencia)
+
+<img width="672" height="714" alt="image" src="https://github.com/user-attachments/assets/ce1030ad-3b5b-41f3-9371-1fc83ddab041" />
+
+De click en Run, espere unos segundo para que arranque el contenedor, en el apartado de Contenedores vera que ya esta corriendo el contenedor
+
+<img width="1114" alt="image" src="https://github.com/user-attachments/assets/f39111f3-d288-4be9-81ee-22ded0b3c0d8" />
+
+### Referencias
+https://learn.microsoft.com/en-us/sql/linux/quickstart-install-connect-docker?view=sql-server-linux-ver16&preserve-view=true&tabs=cli&pivots=cs1-bash#pullandrun2022
