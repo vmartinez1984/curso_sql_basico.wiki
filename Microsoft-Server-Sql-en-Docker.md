@@ -42,8 +42,11 @@ Ejecutara el Visual Installer
 
 <img width="513" height="307" alt="image" src="https://github.com/user-attachments/assets/3c873a99-0931-42c9-830e-6e6738afc3b8" />
 
-
+<br/>
 <img width="491" height="357" alt="image" src="https://github.com/user-attachments/assets/75ebdd4a-a610-44a2-aff8-f282a49e0a26" />
+
+<br/>
+<img width="524" height="312" alt="image" src="https://github.com/user-attachments/assets/8a032b18-9787-4023-bfda-29246fda7954" />
 
 
 ### Referencias
