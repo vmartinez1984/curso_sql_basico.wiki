@@ -48,6 +48,19 @@ Ejecutara el Visual Installer
 <br/>
 <img width="524" height="312" alt="image" src="https://github.com/user-attachments/assets/8a032b18-9787-4023-bfda-29246fda7954" />
 
+<br/>
+De click a instalar y espere
+
+<img width="1297" height="739" alt="image" src="https://github.com/user-attachments/assets/f348cca2-6445-42e6-8dbb-4e5c85293378" />
+
+De click en conectar
+
+<img width="167" height="180" alt="image" src="https://github.com/user-attachments/assets/f257a5b0-425e-42b4-b94c-b1358e721a62" />
+
+Llene los datos conforme a al siguiente imagen y sus datos de arranque del contenedor
+
+<img width="514" height="619" alt="image" src="https://github.com/user-attachments/assets/e75a0e7f-f5f7-4e5b-a5b8-40dc34f3b192" />
+
 
 ### Referencias
 https://learn.microsoft.com/en-us/sql/linux/quickstart-install-connect-docker?view=sql-server-linux-ver16&preserve-view=true&tabs=cli&pivots=cs1-bash#pullandrun2022
