@@ -22,6 +22,7 @@ Llenelo con los siguientes datos:
 
 - Container name: ms_sql (Puede colocar algun otro solo hagalo en snake_case)
 - Host port: 1433 (Puedo cambiarlo solo recuerde el puerto a usar)
+
 Variables de entorno
 - ACCEPT_EULA=Y 
 - MSSQL_SA_PASSWORD=SqlBasico2025# (Puede colocar la que quiera solo debe cumplir las condiciones de contraseña segura, vea la referencia)
