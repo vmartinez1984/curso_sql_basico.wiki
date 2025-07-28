@@ -61,6 +61,9 @@ Llene los datos conforme a al siguiente imagen y sus datos de arranque del conte
 
 <img width="514" height="619" alt="image" src="https://github.com/user-attachments/assets/e75a0e7f-f5f7-4e5b-a5b8-40dc34f3b192" />
 
+<img width="748" height="425" alt="image" src="https://github.com/user-attachments/assets/d3333916-d033-4e42-84d7-a52450591dab" />
+
+Ya esta conectado
 
 ### Referencias
 https://learn.microsoft.com/en-us/sql/linux/quickstart-install-connect-docker?view=sql-server-linux-ver16&preserve-view=true&tabs=cli&pivots=cs1-bash#pullandrun2022
