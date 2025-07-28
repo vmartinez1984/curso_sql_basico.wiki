@@ -1,7 +1,7 @@
 #Xampp
 Para este curso se usara Xampp, por que es facil de instalar y tiene panel de control para activar la bases de datos, en caso de no usarla simplemente puede apagarla. Ademas si la usa continuamente puede activar el servicio para que se ejecute al inicial el windows. Ademas que también es facil de desintalar por si tien limitados los recurso.
 
-Descargue de
+Descargue de https://www.apachefriends.org/download.html
 
 En la página y en la sección de descarga vera algo como lo siguiente:
 
