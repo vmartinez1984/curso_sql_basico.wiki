@@ -33,5 +33,18 @@ De click en Run, espere unos segundo para que arranque el contenedor, en el apar
 
 <img width="1114" alt="image" src="https://github.com/user-attachments/assets/f39111f3-d288-4be9-81ee-22ded0b3c0d8" />
 
+# SQL Server Mangement Studio
+Descargue de  instale SQL Server Mangement Studio
+
+<img width="886" height="259" alt="image" src="https://github.com/user-attachments/assets/202ce211-7823-46c6-baa7-ed40f7071fc9" />
+
+Ejecutara el Visual Installer
+
+<img width="513" height="307" alt="image" src="https://github.com/user-attachments/assets/3c873a99-0931-42c9-830e-6e6738afc3b8" />
+
+
+<img width="491" height="357" alt="image" src="https://github.com/user-attachments/assets/75ebdd4a-a610-44a2-aff8-f282a49e0a26" />
+
+
 ### Referencias
 https://learn.microsoft.com/en-us/sql/linux/quickstart-install-connect-docker?view=sql-server-linux-ver16&preserve-view=true&tabs=cli&pivots=cs1-bash#pullandrun2022
