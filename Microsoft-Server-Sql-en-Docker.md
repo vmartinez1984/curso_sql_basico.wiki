@@ -36,7 +36,7 @@ De click en Run, espere unos segundo para que arranque el contenedor, en el apar
 # SQL Server Mangement Studio
 Descargue de  instale SQL Server Mangement Studio
 
-<img width="886" height="259" alt="image" src="https://github.com/user-attachments/assets/202ce211-7823-46c6-baa7-ed40f7071fc9" />
+<img width="886" alt="image" src="https://github.com/user-attachments/assets/202ce211-7823-46c6-baa7-ed40f7071fc9" />
 
 Ejecutara el Visual Installer
 
