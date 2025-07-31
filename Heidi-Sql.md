@@ -1,4 +1,3 @@
-# HeidiSql
 Esta es una herramienta para la administración de la base de datos, la cual es libre, fácil y muy intuitiva.
 
 Descarguela en https://www.heidisql.com/download.php
